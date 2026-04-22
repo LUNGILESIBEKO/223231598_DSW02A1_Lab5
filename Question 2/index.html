@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mr. Surname Blender</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="surname.js" defer></script>
+</head>
+
+<body>
+
+<h1>Mr. Surname Blender</h1>
+
+<table>
+  <tr>
+    <td>Surname:</td>
+    <td><input id="surname" type="text" size="20" placeholder="Enter surname"></td>
+  </tr>
+
+  <tr>
+    <td>Font:</td>
+    <td>
+      <select id="font">
+        <option>Arial</option>
+        <option>Comic Sans MS</option>
+        <option>Times New Roman</option>
+        <option>Verdana</option>
+      </select>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Position:</td>
+    <td>
+      <input id="sequential" name="pos" type="radio" value="seq" checked> Sequential
+      <input id="random" name="pos" type="radio" value="rand"> Random
+      <input id="reverse" name="pos" type="radio" value="rev"> Reverse
+    </td>
+  </tr>
+
+  <tr>
+    <td>Text Color:</td>
+    <td>
+      <select id="color-select">
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+      </select>
+    </td>
+  </tr>
+
+  <tr>
+    <td>Font Size:</td>
+    <td>
+      <input id="font-size" type="number" value="16" min="8" max="72">
+    </td>
+  </tr>
+
+  <tr>
+    <td>Controls:</td>
+    <td>
+      <button id="blend-btn">Blend Now</button>
+    </td>
+  </tr>
+</table>
+
+<div id="output"></div>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+#car-info {
+  background-color: white;
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#car-img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+#guess-ui {
+  margin-top: 20px;
+}
+
+select, button {
+  padding: 8px 12px;
+  margin: 5px;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background-color: #2d89ef;
+  color: white;
+}
+
+button.disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+.hidden {
+  display: none;
+}
